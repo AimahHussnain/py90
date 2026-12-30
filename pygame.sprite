@@ -1,0 +1,26 @@
+import pygame
+import random
+SCREEN_WIDTH, SCREEN_HEIGHT = 500, 400
+movement_speed = 5
+Font_Size = 72
+pygame.init()
+pygame_background = pygame.image.scale(pygame.image.load("background.png"), (SCREEN_WIDTH, SCREEN_HEIGHT))
+font = pygame.font.SysFont("Times New Roman", Font_Size)
+class sprite(pygame.sprite.Sprite):
+    def_init(self, color,width, height):
+    super()._init_(
+    self.init.surface = pygame.Surface([width, height])
+    self.init.surface.fill(color)
+    pygame.color("dorgerblue"))
+    pygame.draw.rect(self.init.surface, color, [0, 0, width, height])
+    self.rect = self.image.get_rect()
+    def move(self, x_change, y_change):
+        self.rect.x += x_change
+        self.rect.y += y_change
+    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+        pygame.display.set_caption("Sprite Movement")
+    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+    all_sprites = pygame.sprite.Group()
+    sprite1 = sprite(pygame.color("red"), 50, 50)
+    sprite1.rect.x = random.randint(0, SCREEN_WIDTH - 50)
+    sprite1.rect.y = random.randint(0, SCREEN_HEIGHT - 50)
